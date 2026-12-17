@@ -1,56 +1,70 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.png">
-    <img alt="Octopus, the model brain for Revit" src="assets/logo-black.png" width="260">
+    <img alt="Octopus, Engineering Intelligence & Execution Layer" src="assets/logo-black.png" width="300">
   </picture>
 </p>
 
-Octopus connects Revit to AI. It learns a project from its model, keeps what it learned, and works in the model with you.
+Octopus is a layer above engineering programs. It runs the work, the project's knowledge and the execution between them, with the AI model you choose. Today it works in Revit, AutoCAD, and Rhino with Grasshopper.
 
-**[mohamdazab.com/octopus](https://mohamdazab.com/octopus/)** · Free preview · Autodesk Revit 2025 on Windows
+**[mohamdazab.com/octopus](https://mohamdazab.com/octopus/)** · Free beta · Windows · [Download the setup](https://github.com/mohamd3azab/octopus-revit/releases/latest)
 
-This repository presents Octopus. The source code is private.
+This repository holds the setup files and presents Octopus. The source code is private.
+
+## One job across programs
+
+1. **Revit.** You select a wall and say what you want: a diamond pattern on its outer face. Octopus sends the wall to Rhino in its real place and size.
+2. **Grasshopper.** The agent builds a definition on the wall's face, with named sliders.
+3. **You.** You move the sliders, or ask for a change in words. The agent looks at a picture of each result.
+4. **Rhino.** You bake the version you like.
+5. **Revit.** It comes back on the same wall, as one shape.
+
+We ran this job from start to end in Revit 2025 and Rhino 8 on 11 December 2026.
+
+## Where it works today
+
+| Program | What Octopus does there | Tested in |
+|---|---|---|
+| **Revit** 2023 to 2027 | Rooms and floors, project memory, office rules, sheets, dimensions, ceilings, families, Excel, changes after a Sync | Revit 2025. The setup also carries builds for 2023, 2024, 2026 and 2027, not yet tested in those versions |
+| **Rhino** 8 | The agent builds in your open document, looks at pictures of it, and sends the result to Revit | Rhino 8 with Revit 2025 |
+| **Grasshopper** in Rhino 8 | The agent builds a definition with named sliders and its own script; you bake what you like | Rhino 8 |
+| **AutoCAD** 2024 | The agent reads the open drawing, draws with a script you approve, and looks at a picture of the result | AutoCAD 2024 |
+
+Work passes between Revit, Rhino and Grasshopper. AutoCAD works on its own drawing. Once Octopus is installed, Claude and Codex reach Rhino and AutoCAD with Revit closed.
+
+## What it knows
+
+Ask an AI how many washbasins are on the third floor and it may well give you a number it made up. On a real project that number goes into a schedule, an order or a meeting, and someone has to answer for it. In Octopus the AI understands the question and code does the counting. If Octopus has not read a category yet, the answer is "unknown".
+
+Today this project knowledge is read from Revit models:
+
+- **Rooms and floors.** Octopus groups the levels into real floors, reads the rooms of the model and its links, and matches elements to their rooms. You review the matches and approve them.
+- **Memory.** Team decisions, client wishes and office rules are kept with their source.
+- **Changes.** After a Sync it lists the changed elements and who last saved them.
+- **Rules.** Each rule returns Pass, Fail, Unknown or Exempt. Missing data never counts as a pass.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.png">
   <img alt="The Resources page: what Octopus reads, what it keeps and what you get" src="assets/overview-light.png">
 </picture>
 
-## Why it exists
-
-Ask an AI how many washbasins are on the third floor and it may well give you a number it made up. On a real project that number goes into a schedule, an order or a meeting, and someone has to answer for it.
-
-In Octopus the AI understands the question and code does the counting. If Octopus has not read a category yet, the answer is "unknown". It does not report zero and it does not guess.
-
-## What it does
-
-**It knows the project.** Octopus groups the levels into real floors, reads the rooms of the model and its links, and matches elements to their rooms. You review the matches and approve them.
-
-**It remembers.** Team decisions, client wishes and office rules are kept with their source. One person's preference stays apart from an office rule.
-
-**It shows what changed.** After a sync it lists the changed elements and who last saved them. You can follow the categories you care about.
-
-**It checks rules.** Each rule returns Pass, Fail, Unknown or Exempt. Missing data never counts as a pass.
-
-**It does the repetitive work.** Ceiling centring, shadow gaps, bulkheads, room dimensions and tags, sheets from Excel, schedules to Excel and back, families placed from a consultant's DWG, printing and export.
-
-**It learns your jobs.** Teach it a job once. It becomes a skill you run again, share with the team or put on the ribbon as a button.
-
 <img alt="The project brain: each cell is something Octopus knows about the project" src="assets/project-brain.png">
 
-<sub>The pictures show the Octopus interface with invented sample data. "Tower Hospital" is not a real project.</sub>
+<sub>The pictures show the Octopus interface in Revit with invented sample data. "Tower Hospital" is not a real project.</sub>
 
-## How it changes a model
+## What stays in your hands
 
-You choose how much freedom it has. With **Ask before acting**, a preview opens in Revit and nothing changes until you press Apply. With **Act directly**, the change is made at once. Either way the change is a single undo step.
+You choose how much freedom it has, with the same four settings in Revit, Rhino and AutoCAD: **Ask before acting** (the default), **Act directly**, **Act with fewer warnings** and **Bypass**. In Revit a preview shows the change before it is kept, and a kept change is one undo step.
+
+Teach it a job once. It becomes a skill you run again, share with the team, or put on the Revit ribbon as a button.
 
 ## Which AI it uses
 
-Use the built-in Octopus chat, or connect Claude, Codex or another MCP client. There is a command line too:
+Use the built-in Octopus chat in Revit, or connect Claude, Codex, Cursor or another app that supports MCP. There is a command line too:
 
 ```
 OctopusMcp.exe tools                  list the tools
-OctopusMcp.exe run project_overview   ask the open model
+OctopusMcp.exe run project_overview   ask the open Revit model
 ```
 
 The numbers come from the same Octopus code whichever one you use.
@@ -59,15 +73,21 @@ The numbers come from the same Octopus code whichever one you use.
 
 Octopus does not upload Revit model files. What it learns is kept on your computer and in your model.
 
-When you ask a question, the question and the project information needed to answer it go to the AI service you use. That can include room names, quantities and notes. If your project is confidential, settle this with your IT department before you start.
+When you ask a question, the question and the project information needed to answer it go to the AI service you use. That can include room names, quantities and notes, and pictures of the agent's work in Rhino and AutoCAD. If your project is confidential, settle this with your IT department before you start.
 
 ## Try it
 
-1. Go to [mohamdazab.com/octopus](https://mohamdazab.com/octopus/).
-2. Write to [hello@mohamdazab.com](mailto:hello@mohamdazab.com?subject=Octopus%20access%20code) for an access code. It is free during the preview.
-3. Install it. It needs no administrator rights.
+You need a Windows computer with Revit 2023 to 2027. The setup adds Rhino 8 and AutoCAD 2024 when it finds them.
 
-It is a preview, so check every result before you rely on it. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
+1. Write to [hello@mohamdazab.com](mailto:hello@mohamdazab.com?subject=Octopus%20access%20code) for an access code, with the programs and versions you use. It is free during the beta.
+2. Download the setup from [mohamdazab.com/octopus](https://mohamdazab.com/octopus/) and run it. It needs no administrator rights. It is not signed yet, so Windows may ask: choose **More info**, then **Run anyway**.
+3. Open Revit, go to the Octopus tab and enter the code. In Claude or Codex, say "I connected Octopus".
+
+It is a beta, so check every result before you rely on it. The gallery of facade patterns is new in 0.9.1 and has not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
+
+## Coming next
+
+In development and not in the setup yet, without a date: Octopus Flow (a window where a job is a chain of steps across the programs), a marketplace for flows and agents, floor plans from a list of rooms, connecting other programs through MCP servers, work in the background, and AutoCAD 2023, 2025, 2026 and 2027.
 
 ## Skills
 
@@ -79,4 +99,4 @@ The skill catalog is open: [octopus-skills](https://github.com/mohamd3azab/octop
 
 ---
 
-© 2026 Mohammad Azab. All rights reserved. Octopus is used under its [licence agreement](https://mohamdazab.com/octopus/license.html). Autodesk and Revit are trademarks of Autodesk, Inc. Octopus is an independent product and is not made, endorsed or supported by Autodesk.
+© 2026 Mohammad Azab. All rights reserved. Octopus is used under its [licence agreement](https://mohamdazab.com/octopus/license.html). Autodesk, Revit and AutoCAD are trademarks of Autodesk, Inc. Rhino and Grasshopper are trademarks of Robert McNeel & Associates. Other names belong to their owners. Octopus is an independent product and is not made, endorsed or supported by any of them.
