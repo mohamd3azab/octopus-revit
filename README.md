@@ -28,9 +28,9 @@ We ran this job from start to end in Revit 2025 and Rhino 8 on 11 December 2026.
 | **Revit** 2023 to 2027 | Rooms and floors, project memory, office rules, sheets, dimensions, ceilings, families, Excel, changes after a Sync | Revit 2025. The setup also carries builds for 2023, 2024, 2026 and 2027, not yet tested in those versions |
 | **Rhino** 8 | The agent builds in your open document, looks at pictures of it, and sends the result to Revit | Rhino 8 with Revit 2025 |
 | **Grasshopper** in Rhino 8 | The agent builds a definition with named sliders and its own script; you bake what you like | Rhino 8 |
-| **AutoCAD** 2024 | The agent reads the open drawing, draws with a script you approve, and looks at a picture of the result | AutoCAD 2024 |
+| **AutoCAD** 2023 to 2027 | The agent reads the open drawing, draws with a script you approve, and looks at a picture of the result | AutoCAD 2024. The setup also carries 2023, 2025, 2026 and 2027, not yet tested in those versions |
 
-Work passes between Revit, Rhino and Grasshopper. AutoCAD works on its own drawing. Once Octopus is installed, Claude and Codex reach Rhino and AutoCAD with Revit closed.
+Work passes between Revit, Rhino and Grasshopper. New in 0.9.2: Revit elements drawn in AutoCAD, and AutoCAD lines and blocks brought into Revit. Once Octopus is installed, Claude and Codex reach Rhino and AutoCAD with Revit closed.
 
 ## What it knows
 
@@ -77,17 +77,26 @@ When you ask a question, the question and the project information needed to answ
 
 ## Try it
 
-You need a Windows computer with Revit 2023 to 2027. The setup adds Rhino 8 and AutoCAD 2024 when it finds them.
+You need a Windows computer with Revit 2023 to 2027. The setup adds Rhino 8 and AutoCAD 2023 to 2027 when it finds them.
 
 1. Write to [hello@mohamdazab.com](mailto:hello@mohamdazab.com?subject=Octopus%20access%20code) for an access code, with the programs and versions you use. It is free during the beta.
 2. Download the setup from [mohamdazab.com/octopus](https://mohamdazab.com/octopus/) and run it. It needs no administrator rights. It is not signed yet, so Windows may ask: choose **More info**, then **Run anyway**.
 3. Open Revit, go to the Octopus tab and enter the code. In Claude or Codex, say "I connected Octopus".
 
-It is a beta, so check every result before you rely on it. The gallery of facade patterns is new in 0.9.1 and has not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
+It is a beta, so check every result before you rely on it. What is listed under "New in 0.9.2" and the gallery of facade patterns have not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
 
-## Coming next
+## New in 0.9.2
 
-In development and not in the setup yet, without a date: Octopus Flow (a window where a job is a chain of steps across the programs), a marketplace for flows and agents, floor plans from a list of rooms, connecting other programs through MCP servers, work in the background, and AutoCAD 2023, 2025, 2026 and 2027.
+In the setup now, built and checked outside the programs, and still to be tried on real projects:
+
+- **Octopus Flow**, a window where a job is a chain of steps across the programs.
+- **Octopus Hub**, beside the Windows clock: the chat, the running jobs and what waits for your answer, with Revit open or closed.
+- **A marketplace** for skills, tools, flows and agents, and agents that read a project and report what changed.
+- **Floor plans from a list of rooms**, as pictures with measured numbers. Drawing them in Revit comes next.
+- **The project in 3D**, in a window or as one file for a browser.
+- **Other programs** through MCP servers you connect.
+- **Work in the background**, on a new file or a copy.
+- **One folder for each project** in `Documents\Octopus`, which you can move or take to another computer.
 
 ## Skills
 
