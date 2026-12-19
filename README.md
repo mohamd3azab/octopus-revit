@@ -83,11 +83,11 @@ You need a Windows computer with Revit 2023 to 2027. The setup adds Rhino 8 and 
 2. Download the setup from [mohamdazab.com/octopus](https://mohamdazab.com/octopus/) and run it. It needs no administrator rights. It is not signed yet, so Windows may ask: choose **More info**, then **Run anyway**.
 3. Open Revit, go to the Octopus tab and enter the code. In Claude or Codex, say "I connected Octopus".
 
-It is a beta, so check every result before you rely on it. What is listed under "New in 0.9.2" and the gallery of facade patterns have not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
+It is a beta, so check every result before you rely on it. The gallery of facade patterns has not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
 
 ## New in 0.9.2
 
-In the setup now, built and checked outside the programs, and still to be tried on real projects:
+In the setup now:
 
 - **Octopus Flow**, a window where a job is a chain of steps across the programs.
 - **Octopus Hub**, beside the Windows clock: the chat, the running jobs and what waits for your answer, with Revit open or closed.
