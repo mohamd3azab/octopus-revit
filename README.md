@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.png">
-    <img alt="Octopus, Engineering Intelligence & Execution Layer" src="assets/logo-black.png" width="300">
+    <img alt="Octopus, The AI Engineering Environment" src="assets/logo-black.png" width="300">
   </picture>
 </p>
 
-Octopus is a layer above engineering programs. It runs the work, the project's knowledge and the execution between them, with the AI model you choose. Today it works in Revit, AutoCAD, and Rhino with Grasshopper.
+**The AI Engineering Environment.** Octopus is an environment above engineering programs. It runs the work, the project's knowledge and the execution between them, with the AI model you choose. Today it works in Revit, AutoCAD, and Rhino with Grasshopper.
 
 **[mohamdazab.com/octopus](https://mohamdazab.com/octopus/)** · Free beta · Windows · [Download the setup](https://github.com/mohamd3azab/octopus-revit/releases/latest)
 
@@ -30,7 +30,7 @@ We ran this job from start to end in Revit 2025 and Rhino 8 on 11 December 2026.
 | **Grasshopper** in Rhino 8 | The agent builds a definition with named sliders and its own script; you bake what you like | Rhino 8 |
 | **AutoCAD** 2023 to 2027 | The agent reads the open drawing, draws with a script you approve, and looks at a picture of the result | AutoCAD 2024. The setup also carries 2023, 2025, 2026 and 2027, not yet tested in those versions |
 
-Work passes between Revit, Rhino and Grasshopper. New in 0.9.2: Revit elements drawn in AutoCAD, and AutoCAD lines and blocks brought into Revit. Once Octopus is installed, Claude and Codex reach Rhino and AutoCAD with Revit closed.
+Work passes between Revit, Rhino and Grasshopper. Revit elements are drawn in AutoCAD, and AutoCAD lines and blocks come into Revit. Once Octopus is installed, Claude and Codex reach Rhino and AutoCAD with Revit closed.
 
 ## What it knows
 
@@ -60,7 +60,7 @@ Teach it a job once. It becomes a skill you run again, share with the team, or p
 
 ## Which AI it uses
 
-Use the built-in Octopus chat in Revit, or connect Claude, Codex, Cursor or another app that supports MCP. There is a command line too:
+Connect Claude, Codex, Cursor or another app that supports MCP. The built-in Octopus chat in Revit is paused for now. There is a command line too:
 
 ```
 OctopusMcp.exe tools                  list the tools
@@ -83,13 +83,17 @@ You need a computer with Windows 10 or 11. The setup adds Octopus to the program
 2. Sign in: open Octopus Flow, go to Settings and choose **Continue with Google**. In Revit you can also sign in on the Octopus tab. To use an access code instead, write to [hello@mohamdazab.com](mailto:hello@mohamdazab.com?subject=Octopus%20access%20code) with the programs and versions you use. It is free during the beta.
 3. In Claude or Codex, start a new chat and say "I connected Octopus".
 
-[What changed in each version](https://mohamdazab.com/octopus/changes.html)
-
 It is a beta, so check every result before you rely on it. The gallery of facade patterns has not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
 
-## New in 0.9.2
+## New in 0.9.9
 
-In the setup now:
+- **No Revit needed to install.** The setup finishes on any Windows 10 or 11 computer.
+- **Ask what your AI did**, how often, and what went wrong. It reads the records on your computer, and code counts the answer.
+- **Very large models:** Rooms opens quickly, and an answer says what Octopus has not read yet.
+
+[What changed in each version](https://mohamdazab.com/octopus/changes.html)
+
+## Also in the setup
 
 - **Octopus Flow**, a window where a job is a chain of steps across the programs.
 - **Octopus Hub**, beside the Windows clock: the chat, the running jobs and what waits for your answer, with Revit open or closed.
