@@ -77,11 +77,11 @@ When you ask a question, the question and the project information needed to answ
 
 ## Try it
 
-You need a Windows computer with Revit 2023 to 2027. The setup adds Rhino 8 and AutoCAD 2023 to 2027 when it finds them.
+You need a computer with Windows 10 or 11. The setup adds Octopus to the programs it finds: Revit 2023 to 2027, Rhino 8 and AutoCAD 2023 to 2027. It finishes without any of them; when you install one later, run the setup again.
 
 1. Write to [hello@mohamdazab.com](mailto:hello@mohamdazab.com?subject=Octopus%20access%20code) for an access code, with the programs and versions you use. It is free during the beta.
 2. Download the setup from [mohamdazab.com/octopus](https://mohamdazab.com/octopus/) and run it. It needs no administrator rights. It is not signed yet, so Windows may ask: choose **More info**, then **Run anyway**.
-3. Open Revit, go to the Octopus tab and enter the code. In Claude or Codex, say "I connected Octopus".
+3. Enter the code in Octopus Flow, under Settings, or in Revit, on the Octopus tab. In Claude or Codex, say "I connected Octopus".
 
 It is a beta, so check every result before you rely on it. The gallery of facade patterns has not been tested on a real project yet. When something is wrong, [open an issue](https://github.com/mohamd3azab/octopus-revit/issues) or write to me. Please leave client names and project files out of public issues.
 
